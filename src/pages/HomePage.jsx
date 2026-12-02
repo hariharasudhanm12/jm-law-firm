@@ -260,7 +260,7 @@ export default function HomePage() {
                 <img
                   src={headAdvocatePhoto}
                   alt="Mr. J. Marikumar, Advocate – Head of Chambers"
-                  className="relative aspect-[4/5] w-full rounded border border-muted-gold bg-navy-mid shadow-lg object-cover object-top"
+                  className="relative aspect-[4/5] w-full rounded border border-muted-gold bg-navy-mid shadow-lg object-cover object-[50%_33%]"
                 />
               </div>
               <p className="mt-5 font-body text-body-sm text-gold-tint text-center lg:text-left tracking-wide">
