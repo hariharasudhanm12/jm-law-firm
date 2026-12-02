@@ -50,6 +50,9 @@ const COURTS_FORUMS = [
   'Madurai Bench of Madras High Court',
 ];
 
+// Toggle to show/hide the Hero and Welcome sections on the Home page.
+const SHOW_HERO_AND_WELCOME = false;
+
 export default function HomePage() {
   const { isTamil } = useLanguage();
 
@@ -60,8 +63,10 @@ export default function HomePage() {
 
   return (
     <>
-      {/* Hero Section */}
-      <section className="relative overflow-hidden bg-deep-navy text-light-on-primary py-section px-gutter-lg border-b-2 border-muted-gold">
+      {SHOW_HERO_AND_WELCOME && (
+        <>
+          {/* Hero Section */}
+          <section className="relative overflow-hidden bg-deep-navy text-light-on-primary py-section px-gutter-lg border-b-2 border-muted-gold">
         <img
           src={heroLawChambers}
           alt=""
@@ -239,6 +244,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+        </>
+      )}
 
       {/* Head of Chambers */}
       <section className="bg-deep-navy text-light-on-primary py-section md:py-20 px-gutter-lg border-b-2 border-muted-gold reveal-on-scroll">
