@@ -1,4 +1,5 @@
 import PageHeader from '../components/PageHeader';
+import OfficeGallery from '../components/OfficeGallery';
 import { FIRM_INFO } from '../data/firmInfo';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 
@@ -120,17 +121,9 @@ export default function ContactUsPage() {
             </div>
           </div>
 
-          {/* Right: Office Map */}
+          {/* Right: Office Photos */}
           <div className="lg:col-span-7">
-            <div className="rounded border border-muted-gold bg-light-surface-container-low shadow-sm overflow-hidden h-full min-h-[360px]">
-              <iframe
-                title="JM LAW FIRM Office Location Map"
-                src={FIRM_INFO.mapsEmbedUrl}
-                className="w-full h-full min-h-[360px] border-0"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              ></iframe>
-            </div>
+            <OfficeGallery minHeightClass="min-h-[360px]" />
           </div>
         </div>
       </section>

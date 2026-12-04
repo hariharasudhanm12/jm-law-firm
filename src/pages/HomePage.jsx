@@ -5,6 +5,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import headAdvocatePhoto from '../assets/head-advocate.jpg';
 import heroLawChambers from '../assets/hero-law-chambers.jpg';
+import OfficeGallery from '../components/OfficeGallery';
 
 const HOW_WE_WORK_STEPS = [
   {
@@ -206,7 +207,7 @@ export default function HomePage() {
                   </span>
                   <span className="font-headline text-title-lg text-deep-navy">7 Days Open</span>
                   <span className="font-body text-body-sm text-light-on-surface-variant">
-                    Mon–Sat 9 AM–9 PM | Sun 10:30 AM–9 PM
+                    Mon–Sat 9 AM–9 PM | Sun 11 AM–2 PM
                   </span>
                 </Link>
               </div>
@@ -312,7 +313,7 @@ export default function HomePage() {
                 <span className="material-symbols-outlined text-title-md text-muted-gold" aria-hidden="true">
                   workspace_premium
                 </span>
-                <span>18 Years of Experience</span>
+                <span>22 Years of Experience</span>
               </div>
 
               <div className="flex flex-wrap items-center gap-x-gutter-lg gap-y-gutter-xs text-body-sm text-light-primary-container">
@@ -334,6 +335,22 @@ export default function HomePage() {
                   </span>
                   <span>{FIRM_INFO.email}</span>
                 </a>
+              </div>
+
+              <div className="flex items-start gap-gutter-xs text-body-sm text-light-primary-container max-w-prose">
+                <span
+                  className="material-symbols-outlined text-body-md text-muted-gold mt-0.5 shrink-0"
+                  aria-hidden="true"
+                >
+                  location_on
+                </span>
+                <span>
+                  <strong className="font-medium text-light-on-primary">Address:</strong>{' '}
+                  {FIRM_INFO.address}
+                  <br />
+                  <strong className="font-medium text-gold-tint">Landmark:</strong>{' '}
+                  {FIRM_INFO.landmark}
+                </span>
               </div>
             </div>
 
@@ -575,15 +592,7 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-6">
-            <div className="rounded border border-muted-gold bg-light-surface-container-low shadow-sm overflow-hidden h-full min-h-[340px]">
-              <iframe
-                title={`JM LAW FIRM Office Location – ${FIRM_INFO.address}`}
-                src={FIRM_INFO.mapsEmbedUrl}
-                className="w-full h-full min-h-[340px] border-0"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              ></iframe>
-            </div>
+            <OfficeGallery minHeightClass="min-h-[340px]" />
           </div>
         </div>
       </section>

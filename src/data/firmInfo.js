@@ -9,13 +9,13 @@ export const FIRM_INFO = {
   email: 'marikumarj@gmail.com',
   emailHref: 'mailto:marikumarj@gmail.com',
   address: '139/1, Railway Feeder Rd, Sivagami Puram, Virudhunagar, Tamil Nadu 626001',
-  hoursShort: 'Mon–Sat 9:00 AM – 9:00 PM | Sun 10:30 AM – 9:00 PM',
+  landmark: 'Near Railway Station, Opposite Income Tax Office',
+  hoursShort: 'Mon–Sat 9:00 AM – 9:00 PM | Sun 11:00 AM – 2:00 PM',
   hoursMonSat: '9:00 AM – 9:00 PM',
-  hoursSun: '10:30 AM – 9:00 PM',
-  mapsSearchUrl:
-    'https://www.google.com/maps/search/?api=1&query=J+M+LAW+FIRM%2C+139%2F1%2C+Railway+Feeder+Rd%2C+Sivagami+Puram%2C+Virudhunagar%2C+Tamil+Nadu+626001&query_place_id=ChIJg7gUTsYtATsRCsWw2hxo_ZM',
+  hoursSun: '11:00 AM – 2:00 PM',
+  mapsSearchUrl: 'https://www.google.com/maps/dir/?api=1&destination=9.592056,77.956444',
   mapsEmbedUrl:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3934.0!2d77.9546109!3d9.5894273!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b012dc64e14b883%3A0x93fd681cdab0c50a!2sJ%20M%20LAW%20FIRM!5e0!3m2!1sen!2sin',
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1967.0!2d77.956444!3d9.592056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwMzUnMzEuNCJOIDc3wrA1Nyc2My4yIkU!5e0!3m2!1sen!2sin',
   logoUrl: jmLogo,
   footerLogoUrl: jmLogo,
 };
