@@ -110,7 +110,9 @@ export default function ContactUsPage() {
                 <span>WhatsApp</span>
               </a>
               <a
-                href={FIRM_INFO.emailHref}
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(FIRM_INFO.email)}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded border border-muted-gold bg-light-surface text-deep-navy font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change"
               >
                 <span className="material-symbols-outlined text-title-md text-gold-dark" aria-hidden="true">

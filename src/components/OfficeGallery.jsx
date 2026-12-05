@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import officeExterior from '../assets/office-exterior.jpg';
 import office1 from '../assets/office-1.jpg';
 import office2 from '../assets/office-2.jpg';
 import office3 from '../assets/office-3.jpg';
@@ -6,6 +7,7 @@ import office4 from '../assets/office-4.jpg';
 
 const OFFICE_PHOTOS = [
   { src: office1, alt: 'JM LAW FIRM – Head of Chambers consultation desk' },
+  { src: officeExterior, alt: 'JM LAW FIRM – Office exterior and entrance', fitClass: 'object-cover object-[50%_70%]' },
   { src: office2, alt: 'JM LAW FIRM – Chambers consultation room' },
   { src: office3, alt: 'JM LAW FIRM – Advocates and legal team workspace' },
   { src: office4, alt: 'JM LAW FIRM – Law library and chambers interior' },
@@ -42,7 +44,7 @@ export default function OfficeGallery({ minHeightClass = 'min-h-[340px]' }) {
           key={photo.alt}
           src={photo.src}
           alt={photo.alt}
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${
+          className={`absolute inset-0 w-full h-full ${photo.fitClass || 'object-cover'} transition-opacity duration-500 ${
             idx === activeIndex ? 'opacity-100' : 'opacity-0 pointer-events-none'
           }`}
         />

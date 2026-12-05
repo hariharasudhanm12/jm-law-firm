@@ -569,7 +569,9 @@ export default function HomePage() {
                 <span>Call Now</span>
               </a>
               <a
-                href={FIRM_INFO.emailHref}
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(FIRM_INFO.email)}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded border border-muted-gold bg-light-surface-container-low text-deep-navy font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change"
               >
                 <span className="material-symbols-outlined text-title-md text-gold-dark" aria-hidden="true">

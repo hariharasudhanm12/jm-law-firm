@@ -8,7 +8,7 @@ export const FIRM_INFO = {
   whatsappHref: 'https://wa.me/919952126565',
   email: 'marikumarj@gmail.com',
   emailHref: 'mailto:marikumarj@gmail.com',
-  address: '139/1, Railway Feeder Rd, Sivagami Puram, Virudhunagar, Tamil Nadu 626001',
+  address: '139/1, Railway Feeder Rd, Madura Coats Colony, Sivagami Puram, Virudhunagar, Tamil Nadu 626001',
   landmark: 'Near Railway Station, Opposite Income Tax Office',
   hoursShort: 'Mon–Sat 9:00 AM – 9:00 PM | Sun 11:00 AM – 2:00 PM',
   hoursMonSat: '9:00 AM – 9:00 PM',

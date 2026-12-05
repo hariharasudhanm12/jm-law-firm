@@ -5,11 +5,13 @@ import { useDocumentTitle } from '../hooks/useDocumentTitle';
 
 const ADVOCATES = [
   { number: '01', name: 'J. Marikumar', qualification: 'B.Com., B.L.', role: 'Advocate' },
-  { number: '02', name: 'R. Sankaranarayanan', qualification: 'B.A., B.L.', role: 'Advocate' },
-  { number: '03', name: 'G. Chandra Prakash', qualification: 'B.A., LL.B.', role: 'Advocate' },
-  { number: '04', name: 'P. Tamil Selvi', qualification: 'B.Sc., LL.B.', role: 'Advocate' },
-  { number: '05', name: 'M. Janani', qualification: 'B.B.A., LL.B.', role: 'Advocate' },
-  { number: '06', name: 'P.T. Shanmugasundaram', qualification: 'B.Sc., B.L.', role: 'Advocate' },
+  { number: '02', name: 'Gunasundharan', qualification: 'M.A., B.L.', role: 'Advocate' },
+  { number: '03', name: 'P.T. Shanmugasundaram', qualification: 'B.Sc., B.L.', role: 'Advocate' },
+  { number: '04', name: 'R. Sankaranarayanan', qualification: 'B.A., B.L.', role: 'Advocate' },
+  { number: '05', name: 'G. Chandra Prakash', qualification: 'B.A., LL.B.', role: 'Advocate' },
+  { number: '06', name: 'P. Tamil Selvi', qualification: 'B.Sc., LL.B.', role: 'Advocate' },
+  { number: '07', name: 'M. Janani', qualification: 'B.B.A., LL.B.', role: 'Advocate' },
+
 ];
 
 export default function OurAdvocatesPage() {
