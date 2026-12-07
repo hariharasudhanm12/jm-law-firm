@@ -19,7 +19,11 @@ export default function Footer() {
           <p className="font-body text-body-sm text-light-primary-container">
             &ldquo;{FIRM_INFO.tagline}&rdquo;
           </p>
-          <p className="font-body text-body-sm text-light-primary-container">{FIRM_INFO.address}</p>
+          <p className="font-body text-body-sm text-light-primary-container">
+            {FIRM_INFO.address}
+            <br />
+            <span className="text-muted-gold">Landmark:</span> {FIRM_INFO.landmark}
+          </p>
         </div>
 
         <div className="flex flex-col gap-gutter-sm">
@@ -62,7 +66,11 @@ export default function Footer() {
           >
             {FIRM_INFO.email}
           </a>
-          <p className="font-body text-body-sm text-light-primary-container">{FIRM_INFO.address}</p>
+          <p className="font-body text-body-sm text-light-primary-container">
+            {FIRM_INFO.address}
+            <br />
+            <span className="text-muted-gold">Landmark:</span> {FIRM_INFO.landmark}
+          </p>
           <p className="font-body text-body-sm text-light-primary-container">
             Mon–Sat: {FIRM_INFO.hoursMonSat}
             <br />

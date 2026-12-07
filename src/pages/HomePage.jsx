@@ -500,6 +500,8 @@ export default function HomePage() {
                   <span className="font-label text-label-sm text-gold-dark uppercase">Address</span>
                   <p className="font-body text-body-md text-deep-navy text-pretty">
                     {FIRM_INFO.address}
+                    <br />
+                    <span className="font-medium text-gold-dark">Landmark:</span> {FIRM_INFO.landmark}
                   </p>
                 </div>
               </div>

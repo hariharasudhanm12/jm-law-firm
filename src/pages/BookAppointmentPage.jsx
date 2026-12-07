@@ -132,6 +132,8 @@ export default function BookAppointmentPage() {
               <div className="w-12 h-px bg-muted-gold/60" aria-hidden="true"></div>
               <p className="font-body text-body-md text-light-on-surface-variant pt-1">
                 {FIRM_INFO.address}
+                <br />
+                <span className="font-medium text-deep-navy">Landmark:</span> {FIRM_INFO.landmark}
               </p>
               <div className="pt-gutter-xs">
                 <a

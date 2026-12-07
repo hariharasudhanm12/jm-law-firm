@@ -67,7 +67,11 @@ export default function ContactUsPage() {
                   <p className="font-label text-label-sm text-light-on-surface-variant uppercase">
                     Office Address
                   </p>
-                  <p className="font-body text-body-md text-deep-navy">{FIRM_INFO.address}</p>
+                  <p className="font-body text-body-md text-deep-navy">
+                    {FIRM_INFO.address}
+                    <br />
+                    <span className="font-medium text-gold-dark">Landmark:</span> {FIRM_INFO.landmark}
+                  </p>
                 </div>
               </div>
 
