@@ -1,5 +1,3 @@
-import jmLogo from '../assets/jm-law-firm-logo.jpg';
-
 export const FIRM_INFO = {
   name: 'JM LAW FIRM',
   tagline: 'Committed to Justice. Dedicated to Your Rights.',
@@ -16,8 +14,8 @@ export const FIRM_INFO = {
   mapsSearchUrl: 'https://www.google.com/maps/dir/?api=1&destination=9.592056,77.956444',
   mapsEmbedUrl:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1967.0!2d77.956444!3d9.592056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwMzUnMzEuNCJOIDc3wrA1Nyc2My4yIkU!5e0!3m2!1sen!2sin',
-  logoUrl: jmLogo,
-  footerLogoUrl: jmLogo,
+  logoUrl: '/jm-logo.svg',
+  footerLogoUrl: '/jm-logo.svg',
 };
 
 export const PRACTICE_DROPDOWN_LINKS = [
