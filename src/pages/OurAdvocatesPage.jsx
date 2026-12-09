@@ -5,7 +5,7 @@ import { useDocumentTitle } from '../hooks/useDocumentTitle';
 
 const ADVOCATES = [
   { number: '01', name: 'J. Marikumar', qualification: 'B.Com., B.L.', role: 'Advocate' },
-  { number: '02', name: 'R.Gunasundharan', qualification: 'M.A., B.L.', role: 'Advocate' },
+  { number: '02', name: 'Dr.R.Gunasundharan', qualification: 'M.A., B.L., Ph.D.,', role: 'Advocate' },
   { number: '03', name: 'P.T. Shanmugasundaram', qualification: 'B.Sc., B.L.', role: 'Advocate' },
   { number: '04', name: 'R. Sankaranarayanan', qualification: 'B.A., B.L.', role: 'Advocate' },
   { number: '05', name: 'G. Chandra Prakash', qualification: 'B.A., LL.B.', role: 'Advocate' },
@@ -50,9 +50,8 @@ export default function OurAdvocatesPage() {
                       {advocate.name}
                     </h2>
                     <span
-                      className={`font-body text-body-md text-light-on-surface-variant ${
-                        advocate.overline ? 'overline decoration-2' : ''
-                      }`}
+                      className={`font-body text-body-md text-light-on-surface-variant ${advocate.overline ? 'overline decoration-2' : ''
+                        }`}
                     >
                       {advocate.qualification}
                     </span>
